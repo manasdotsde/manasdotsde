@@ -1,16 +1,23 @@
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2200&pause=1200&color=67E8F9&background=0D1117&center=true&vCenter=true&repeat=false&width=650&height=95&lines=manasdotsde%40dev%3A~%24+whoami;Hey%2C+I%27m+Manas+Singh." alt="Terminal introduction: Hey, I'm Manas Singh." />
+</p>
+
 # Hey, I'm Manas 👋
 
-I'm a first-year Computer Science student at **ABES Engineering College, Ghaziabad**. I’m learning to build websites, and I like how the same screen can feel completely different depending on the colors, typography, and animations you choose.
-
-### 🌐 What I want to build
-
-A personal site that feels like opening a letter. A portfolio that looks like a terminal. A retro arcade page with a blinking “Press Start.” I want to try different genres and see what I can make with each one.
+I'm a first-year Computer Science student at **ABES Engineering College, Ghaziabad**. I write small programs in **C++**, explore datasets with **Python**, and I'm learning how to build for the web.
 
 ### 💻 What I'm learning
 
-<img src="https://skillicons.dev/icons?i=html,cpp,python,vscode&theme=dark" alt="HTML, C++, Python and Visual Studio Code" />
+<img src="https://skillicons.dev/icons?i=cpp,python,html,vscode&theme=dark" alt="C++, Python, HTML and Visual Studio Code" />
 
-- **Web development** — Starting with HTML. Next, I want to use CSS for layouts that look good on a phone and JavaScript for interactions.
-- **C++ & Python** — Practicing programming fundamentals through small programs and college assignments.
+- **C++** — Solving problems with loops and arrays.
+- **Python** — Using pandas and Matplotlib to turn rows of data into charts.
+- **Up next** — Java ☕
+
+### 🌾 What I'm building
+
+**Crop Yield & Weather Analysis**  
+*How does crop yield vary with rainfall?*  
+I'm exploring this question in Python for my first-year project. I'm using charts to see patterns that are hard to spot in a spreadsheet.
 
 [Explore my repositories →](https://github.com/manasdotsde?tab=repositories)
