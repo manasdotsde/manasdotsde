@@ -16,8 +16,5 @@ I'm a first-year Computer Science student at **ABES Engineering College, Ghaziab
 
 ### 🌾 What I'm building
 
-**Crop Yield & Weather Analysis**  
-*How does crop yield vary with rainfall?*  
-I'm exploring this question in Python for my first-year project. I'm using charts to see patterns that are hard to spot in a spreadsheet.
-
+**Exploring my Intrest in various geners**  
 [Explore my repositories →](https://github.com/manasdotsde?tab=repositories)
